@@ -24,10 +24,6 @@ TabZen is a minimal and distraction-free Chrome Extension that transforms your n
 
 ![Focus Mode](screenshots/focus-mode.png)
 
-### Block Screen
-
-![Block Screen](screenshots/block-screen.png)
-
 ### Blocklist Panel
 
 ![Blocklist](screenshots/blocklist.png)
